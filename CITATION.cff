@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se utilizar este software, por favor cite-o conforme abaixo."
+title: "CIÊNCIA DE DADOS - Delean Mafra - PROJETO DE EXTENSÃO III"
+version: "v1.0.0.6"
+authors:
+  - family-names: "Mafra"
+    given-names: "Delean Plince"
+doi: 10.5281/zenodo.18143148
+date-released: 2026-01-04
+license: CC-BY-NC-4.0
+url: "https://delean-mafra.github.io/pex3/"
+repository-code: "https://github.com/Delean-Mafra/pex3"
+keywords:
+  - "python"
+  - "flask"
+  - "financial-management"
+  - "inventory-management"
+  - "data-science"
